@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.1.7",
+    "AssemblyVersion": "0.0.2.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.1.7/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.1.7/latest.zip",
-    "Changelog": "Add eight optional incoming Tell sounds under Chat > Alerts, with previews and a saved volume setting that defaults to 30%."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.1/latest.zip",
+    "Changelog": "Rework Hardstyle Arena, Moonlit Lake, and Northern Lights with varied festival effects, seasonal lakeside weather, and an arctic fjord with reflections and evolving auroras."
   }
 ]
