@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.2.1",
+    "AssemblyVersion": "0.0.2.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.1/latest.zip",
-    "Changelog": "Rework Hardstyle Arena, Moonlit Lake, and Northern Lights with varied festival effects, seasonal lakeside weather, and an arctic fjord with reflections and evolving auroras."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.2/latest.zip",
+    "Changelog": "New flat Metro-style design with larger headings, presence shown by shape, day dividers and a new-messages marker, and a typing line above the composer. Open chats are restored after a restart, legacy imports and GIFs are improved, and background shaders compile off the draw thread."
   }
 ]
