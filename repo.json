@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.2.5",
+    "AssemblyVersion": "0.0.2.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.5/latest.zip",
-    "Changelog": "New transparency slider under Settings > Appearance lets the game show through the window. Short conversations now sit right above the message field. Party chat groups consecutive lines of one sender, has a group symbol and shows how many party members use cchat. Background votes highlight Yes and show a time bar, and the note on how a request ended can be closed. The compact list dims contacts who are not online via cchat."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.6/latest.zip",
+    "Changelog": "The game's right-click menu on a player now has the entry Write in cchat, which opens the chat with them. The search field also finds text in saved messages; a click on a hit opens the history at that message. A new button in the history jumps back to the latest message and shows how many arrived meanwhile. Text gets a dark edge when the window is transparent, so it stays readable."
   }
 ]
