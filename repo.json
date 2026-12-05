@@ -3,16 +3,16 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.2.3",
+    "AssemblyVersion": "0.0.2.4",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
-    "Description": "Open with /cchat. Tell history is saved unencrypted on this PC, separately for each character. cchat Presence shares your character name, home world, and live status with its server, not your Tell text. External image previews contact their hosts directly.",
+    "Description": "Open with /cchat. Tell history is saved unencrypted on this PC, separately for each character. cchat Presence shares your character name, home world, and live status with its server, not your Tell text. With party chat switched on it also sends the names and home worlds of your party members, not what is written in party chat. External image previews contact their hosts directly.",
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.3/latest.zip",
-    "Changelog": "Hardstyle Arena is far more random and flows between looks: colours turn round the colour wheel, LED wall visuals dissolve into each other and lasers glide between patterns. Adds six wall visuals, four laser patterns, moving-head formations and kick fills. This motif includes flashing lights."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.4/latest.zip",
+    "Changelog": "New optional party chat: switch it on under Settings > Chat > Behavior or in any contact menu to read and write party chat in the messenger, with its own history, a typing line and a shared background that the party votes on. Background requests now show a 60-second countdown and say whether they were accepted, declined, withdrawn or expired."
   }
 ]
