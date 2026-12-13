@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.3.1",
+    "AssemblyVersion": "0.0.3.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.1/latest.zip",
-    "Changelog": "The settings have a third page, Addons, next to Chat and Appearance. The TellMobile entry has moved there from Chat > Behavior and shows next to its name whether the add-on is running, switched off or not installed."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.2/latest.zip",
+    "Changelog": "TellMobile 0.1.6.0 can use cchat's emote picker in its app and web interface. While the phone or browser shows a chat, the other person sees in cchat that you are typing there, and the phone shows when they type back; for that time cchat watches this chat instead of the one in its window."
   }
 ]
