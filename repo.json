@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.2.9",
+    "AssemblyVersion": "0.0.3.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.9/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.9/latest.zip",
-    "Changelog": "With TellMobile 0.1.2.0 installed, the website button in the footer and the menu entry open TellMobile's web interface in your browser, already signed in. While TellMobile's server is off, its window opens instead. Without TellMobile the button opens the plugin's website as before."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.0/latest.zip",
+    "Changelog": "TellMobile's web interface can now search for GIFs and shows a chat's animated background moving behind the messages; both need TellMobile 0.1.3.0. Without TellMobile installed, the button for TellMobile in the browser opens Dalamud's plugin installer with TellMobile searched for, instead of the plugin's website."
   }
 ]
