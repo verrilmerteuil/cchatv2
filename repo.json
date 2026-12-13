@@ -14,5 +14,21 @@
     "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.3.2/latest.zip",
     "Changelog": "TellMobile 0.1.6.0 can use cchat's emote picker in its app and web interface. While the phone or browser shows a chat, the other person sees in cchat that you are typing there, and the phone shows when they type back; for that time cchat watches this chat instead of the one in its window."
+  },
+  {
+    "Author": "cchat",
+    "Name": "TellMobile",
+    "InternalName": "TellMobile",
+    "AssemblyVersion": "0.1.6.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "Read and answer your Tells on your phone or in a browser.",
+    "Description": "Add-on for cchat that also works on its own. Open with /tellmobile. It runs a small server inside the game, protected by a pairing code, that passes your Tells to the TellMobile Android app or a browser on your home network and sends your replies. Anyone on your network who has the pairing code can read and send Tells as you. Tell history for the phone is saved unencrypted on this PC. Nothing is sent to the internet.",
+    "Tags": ["chat", "tells", "mobile", "android", "web"],
+    "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
+    "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/tellmobile/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/tellmobile-v0.1.6.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/tellmobile-v0.1.6.0/latest.zip",
+    "Changelog": "The Android app (0.1.4) and the web interface can search like cchat: chats by name and, from two characters, the tells containing the text; a hit opens the chat at that tell. A new button next to the input opens cchat's emote picker, and a picked emote goes in at the cursor. While a chat is shown, the other person sees in cchat that you are typing, and the app and web interface show when they type back; this works only between cchat users. The emote picker and the typing indicator need cchat 0.0.3.2."
   }
 ]
