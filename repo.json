@@ -3,7 +3,7 @@
     "Author": "cchat",
     "Name": "cchat",
     "InternalName": "cchat",
-    "AssemblyVersion": "0.0.2.8",
+    "AssemblyVersion": "0.0.2.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "A compact messenger for FFXIV Tells.",
@@ -11,8 +11,8 @@
     "Tags": ["chat", "messenger", "tells"],
     "RepoUrl": "https://github.com/verrilmerteuil/cchatv2",
     "IconUrl": "https://raw.githubusercontent.com/verrilmerteuil/cchatv2/main/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.8/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.8/latest.zip",
-    "Changelog": "New shared background Season: XMAS: a village square on Christmas Eve with a decorated tree, snowfall and, now and then, a sleigh crossing the moon. The footer has a button that opens the plugin's website; the menus of the chat list and of a contact have an entry for it too. The tile behind a contact's initials now has its own colour for each first letter. In the message field the up and down arrows bring back the last ten texts you sent. A GIF you pick is sent at once as its own message; what you were writing stays in the field. Together with TellMobile 0.1.1.0, your phone and the browser show the same open chats as cchat, and the browser shows emotes and GIFs as pictures."
+    "DownloadLinkInstall": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.9/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/verrilmerteuil/cchatv2/releases/download/v0.0.2.9/latest.zip",
+    "Changelog": "With TellMobile 0.1.2.0 installed, the website button in the footer and the menu entry open TellMobile's web interface in your browser, already signed in. While TellMobile's server is off, its window opens instead. Without TellMobile the button opens the plugin's website as before."
   }
 ]
